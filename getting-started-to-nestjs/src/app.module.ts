@@ -1,6 +1,8 @@
 import { Module } from '@nestjs/common';
 import { createObserveModule } from '@nestjs/observe';
 import { UsersModule } from './users/users.module.js';
+import { PrismaModule } from './prisma/prisma.module.js';
+import { AuthModule } from './auth/auth.module.js';
 
 export const { ObserveModule, ObserveInstrument } = createObserveModule();
 
@@ -15,6 +17,8 @@ export const { ObserveModule, ObserveInstrument } = createObserveModule();
       serviceId: 'getting-started-to-nestjs',
     }),
     UsersModule,
+    PrismaModule,
+    AuthModule,
   ],
   controllers: [],
   providers: [],
